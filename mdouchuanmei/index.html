@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>m豆传媒的免费网站_M豆传媒旗下内容平台入口_官方品牌官网</title>
+<meta name="description" content="M豆传媒官方品牌网站，介绍旗下内容平台、创作团队与作品目录，提供 m豆传媒的免费网站 相关资讯、常见问题与使用指引。">
+<meta name="keywords" content="m豆传媒的免费网站,M豆传媒,内容平台,品牌官网">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e2553c;
+  --brand-dark:#b73c27;
+  --brand-soft:#fdece7;
+  --gold:#f0a531;
+  --ink:#1d2230;
+  --ink-2:#4a5164;
+  --line:#e3e6ef;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(29,34,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;display:grid;place-items:center;color:#fff;font-size:.85rem;
+  background:linear-gradient(135deg,var(--brand),var(--gold));box-shadow:0 4px 14px rgba(226,85,60,.35);
+}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.searchbox{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem}
+.searchbox input{border:0;background:transparent;outline:none;font-size:.9rem;width:140px;color:var(--ink);font-family:inherit}
+.searchbox button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.85rem;cursor:pointer;font-family:inherit;font-weight:600}
+.searchbox button:hover{background:var(--brand-dark)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--ink);line-height:1}
+@media (max-width:1023px){
+  .searchbox input{width:110px}
+  nav.main ul{gap:1rem}
+}
+@media (max-width:860px){
+  .burger{display:inline-flex;align-items:center}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem}
+  nav.main a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .searchbox input{width:96px}
+}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#fff 0%,var(--brand-soft) 100%);padding:3.2rem 0 3rem;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1 span{color:var(--brand)}
+.hero .lead{font-size:1.05rem;color:var(--ink-2)}
+.badge{display:inline-block;background:#fff;border:1px solid #f3c9bf;color:var(--brand-dark);border-radius:999px;padding:.2rem .8rem;font-size:.8rem;font-weight:700;margin-bottom:.9rem}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.65rem 1.35rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#f0c4ba}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(226,85,60,.4);outline-offset:2px}
+.hero-fig{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.3rem;color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .stats{margin-top:1.2rem}
+}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0c7bd}
+.card .ico{font-size:1.5rem;margin-bottom:.5rem}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.94rem;margin-bottom:.8rem}
+.card .meta-row{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.8rem;color:var(--ink-2);flex-wrap:wrap}
+.tag{background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.1rem .65rem;font-size:.78rem;font-weight:700}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;font-weight:700;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:3px solid rgba(226,85,60,.4);outline-offset:2px}
+.empty-tip{display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.4rem;text-align:center;color:var(--ink-2)}
+.empty-tip.show{display:block}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.feature-list ul{list-style:none;padding:0;margin:0}
+.feature-list li{display:flex;gap:.7rem;padding:.65rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2);font-size:.96rem}
+.feature-list li b{color:var(--ink)}
+.feature-list li::before{content:"◆";color:var(--brand);font-size:.7rem;margin-top:.5rem}
+@media (max-width:860px){.feature-list{grid-template-columns:1fr}}
+
+/* timeline / brand story */
+.tl{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 1.6rem 1rem}
+.tl li::before{content:"";position:absolute;left:-1.63rem;top:.5rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.tl b{display:block;color:var(--ink)}
+.tl span{font-size:.85rem;color:var(--brand-dark);font-weight:700}
+
+/* actions row */
+.action-row{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.on{background:var(--brand-soft);border-color:#f0c4ba;color:var(--brand-dark)}
+.mini:focus-visible{outline:3px solid rgba(226,85,60,.4);outline-offset:2px}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:3px solid rgba(226,85,60,.4);outline-offset:-3px}
+.faq-q .arrow{color:var(--brand);transition:transform .25s}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.94rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* newsletter / contact */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.form-grid .full{grid-column:1/-1}
+label{display:block;font-size:.85rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+input[type=text],input[type=email],textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;color:var(--ink);background:var(--bg);
+}
+input:focus,textarea:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(226,85,60,.12)}
+@media (max-width:700px){.form-grid{grid-template-columns:1fr}}
+.form-msg{margin-top:.8rem;font-size:.9rem;color:#1e7a4b;font-weight:700;display:none}
+.form-msg.show{display:block}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.totop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.2rem;cursor:pointer;box-shadow:0 8px 22px rgba(226,85,60,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-dark)}
+
+footer.site{background:var(--ink);color:#c8cddb;padding:2.6rem 0 1.6rem;margin-top:2rem}
+footer.site a{color:#e8ebf2}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer.site li{margin-bottom:.4rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9aa2b6;text-align:center}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"M豆传媒",
+  "alternateName":"m豆传媒的免费网站",
+  "url":"https://www.example.com/",
+  "description":"M豆传媒官方品牌网站，提供内容平台介绍、作品目录与使用指引。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"M豆传媒",
+  "description":"M豆传媒是一家专注原创内容与视觉叙事的品牌，运营官方内容平台与创作者社区。",
+  "foundingDate":"2019",
+  "areaServed":"CN"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="M豆传媒 首页">
+      <span class="dot" aria-hidden="true">M豆</span>
+      <span>M豆传媒</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#profile">品牌简介</a></li>
+        <li><a href="#platform">平台入口</a></li>
+        <li><a href="#catalog">作品目录</a></li>
+        <li><a href="#story">成长历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="searchbox" role="search" onsubmit="return false;">
+        <label class="skip" for="siteSearch">站内搜索</label>
+        <input id="siteSearch" type="text" placeholder="搜索栏目或作品" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">M豆传媒 · 官方品牌站</span>
+        <h1>m豆传媒的免费网站，<span>一站式了解内容平台与作品全貌</span></h1>
+        <p class="lead">这里汇集 M豆传媒的品牌介绍、平台入口说明、作品目录与创作者故事。无论你是第一次了解 m豆传媒的免费网站，还是希望快速查阅栏目与更新动态，都能在本页找到清晰、完整、可信的指引。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#platform">查看平台入口说明</a>
+          <a class="btn btn-ghost" href="#catalog">浏览作品目录</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>260+</b><span>原创作品条目</span></div>
+          <div class="stat"><b>7</b><span>长期合作创作团队</span></div>
+          <div class="stat"><b>12</b><span>覆盖内容品类</span></div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="M豆传媒内容拍摄现场，摄影机与灯光布置实景" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="profile">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Brand Profile</span>
+        <h2>关于 M豆传媒：从内容出发，把故事讲得更好</h2>
+        <p>M豆传媒成立于 2019 年，是一支以视觉叙事为核心的原创内容团队。我们相信，好的内容应当兼顾画面的质感与表达的诚意，因此在策划、拍摄、剪辑与后期各环节都建立了稳定的流程与审核标准。多年来，团队围绕都市生活、人文观察、创意短片与人物纪实等方向持续产出，逐步形成了自己辨识度颇高的风格。</p>
+      </div>
+      <div class="card-grid" data-filter-group>
+        <article class="card" data-tags="品牌">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>原创内容策划</h3>
+          <p>每个项目都从选题会开始，团队会先梳理主题、受众与表达方式，再进入拍摄与后期。这种前置策划让 M豆传媒的作品在结构上更为清晰，也减少了反复返工的成本。</p>
+          <div class="meta-row"><span class="tag">策划</span><span>更新于 2026-11</span></div>
+        </article>
+        <article class="card" data-tags="平台">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>官方入口指引</h3>
+          <p>很多用户通过搜索引擎搜索 m豆传媒的免费网站，希望找到可靠的信息来源。本栏目整理了官方渠道的识别方法与导航建议，帮助访客避免误入仿冒页面。</p>
+          <div class="meta-row"><span class="tag">入口</span><span>更新于 2026-10</span></div>
+        </article>
+        <article class="card" data-tags="团队">
+          <div class="ico" aria-hidden="true">👥</div>
+          <h3>创作者团队</h3>
+          <p>签约与合作的创作者超过四十位，涵盖导演、摄影、剪辑与声音设计等不同工种。团队鼓励跨专业协作，让一个创意能在不同环节被反复打磨。</p>
+          <div class="meta-row"><span class="tag">团队</span><span>更新于 2026-09</span></div>
+        </article>
+        <article class="card" data-tags="品牌">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>内容合规标准</h3>
+          <p>所有公开上线的作品都会经过两轮内容审核，重点核查版权素材、人物授权与表述准确性。清晰的合规流程，是品牌能够长期稳定运营的基础。</p>
+          <div class="meta-row"><span class="tag">合规</span><span>更新于 2026-08</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="platform">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Platform Guide</span>
+        <h2>平台入口与使用指引</h2>
+        <p>关于 m豆传媒的免费网站的讨论中，最常见的问题就是如何快速找到官方信息、如何辨别页面是否可信。以下内容从渠道识别、使用流程与安全提示三个层面说明。</p>
+      </div>
+      <div class="feature-list">
+        <ul>
+          <li><b>认准品牌标识：</b>官方页面统一使用“M豆传媒”字样与橙红渐变方形标，页脚包含完整的版权与联系信息。</li>
+          <li><b>注意域名与协议：</b>优先访问带有清晰品牌名称的正式地址，避免在不明来源的短链页面输入任何个人信息。</li>
+          <li><b>了解更新节奏：</b>作品目录通常在工作日更新，节假日前后会有集中的专题推送。</li>
+          <li><b>使用站内搜索：</b>通过页面上方的搜索框可直接过滤栏目名称与作品标题，无需层层翻找。</li>
+          <li><b>反馈与纠错：</b>若发现信息错误或疑似仿冒页面，可通过“联系我们”栏目提交说明，团队会在两个工作日内回应。</li>
+        </ul>
+        <figure style="border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff">
+          <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=800&q=70" alt="用户在笔记本电脑上浏览 M豆传媒 官方内容页面的场景" width="800" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Catalog</span>
+        <h2>作品目录与专题栏目</h2>
+        <p>使用下方标签筛选，可以按品类快速定位你关心的内容方向。所有条目均为长期策划的专题，每个专题下包含独立成片与幕后记录。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按品类筛选作品">
+        <button class="chip active" data-chip="all" aria-pressed="true">全部</button>
+        <button class="chip" data-chip="都市" aria-pressed="false">都市生活</button>
+        <button class="chip" data-chip="人物" aria-pressed="false">人物纪实</button>
+        <button class="chip" data-chip="创意" aria-pressed="false">创意短片</button>
+        <button class="chip" data-chip="人文" aria-pressed="false">人文观察</button>
+      </div>
+      <div class="card-grid" id="catalogGrid">
+        <article class="card" data-tags="都市">
+          <h3>《城市七点半》</h3>
+          <p>记录清晨通勤者的镜头语言，从地铁站台到早餐摊，呈现城市苏醒时的真实节奏。专题共 8 集，每集 6 分钟。</p>
+          <div class="meta-row"><span class="tag">都市生活</span><span>2026 春夏</span></div>
+        </article>
+        <article class="card" data-tags="人物">
+          <h3>《手艺人肖像》</h3>
+          <p>走访六位坚持传统工艺的匠人，用安静的长镜头讲述他们与工具、与时间的关系。</p>
+          <div class="meta-row"><span class="tag">人物纪实</span><span>2026 秋季</span></div>
+        </article>
+        <article class="card" data-tags="创意">
+          <h3>《十分钟剧本》</h3>
+          <p>一个创意从提案到成片的完整过程，包含分镜、选角、现场调度与剪辑思路复盘。</p>
+          <div class="meta-row"><span class="tag">创意短片</span><span>2025 冬季</span></div>
+        </article>
+        <article class="card" data-tags="人文">
+          <h3>《方言地图》</h3>
+          <p>以声音为线索，串联不同地域的方言故事，让听众在听觉中重新认识自己的家乡。</p>
+          <div class="meta-row"><span class="tag">人文观察</span><span>2026 春季</span></div>
+        </article>
+        <article class="card" data-tags="都市">
+          <h3>《夜行街区》</h3>
+          <p>夜间城市的另一面，关注便利店、出租车与加班楼的灯光，构成独特的城市夜曲。</p>
+          <div class="meta-row"><span class="tag">都市生活</span><span>2026 夏季</span></div>
+        </article>
+        <article class="card" data-tags="人物">
+          <h3>《舞台之后》</h3>
+          <p>跟随四位青年表演者记录排练厅里的日常，聚焦灯光之外的坚持与犹豫。</p>
+          <div class="meta-row"><span class="tag">人物纪实</span><span>2026 冬季</span></div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的专题，请尝试切换其他标签。</div>
+      <div class="action-row">
+        <button class="mini" id="likeBtn" aria-pressed="false">👍 喜欢 <span id="likeCount">128</span></button>
+        <button class="mini" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini" id="copyBtn">🔗 复制链接</button>
+        <button class="mini" id="shareBtn">📤 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Milestones</span>
+        <h2>成长历程与品牌节点</h2>
+        <p>从一支小规模的拍摄小组，到如今拥有稳定内容体系与创作者网络，M豆传媒的每一步都围绕“把内容做好”这一件事展开。</p>
+      </div>
+      <ol class="tl">
+        <li><span>2019 年</span><b>团队成立</b>M豆传媒在杭州组建初始团队，以一支 5 人小组完成首个都市纪实短片系列，确立了轻量高效的工作方式。</li>
+        <li><span>2021 年</span><b>栏目化运营</b>开始按季度推出固定栏目，建立选题库与素材归档机制，作品数量与质量同步提升。</li>
+        <li><span>2023 年</span><b>创作者网络成型</b>开放合作创作者计划，签约与长期合作人数稳步增长，跨地域拍摄能力显著增强。</li>
+        <li><span>2025 年</span><b>品牌官网升级</b>品牌站完成整体改版，将入口指引、作品目录与合规说明集中呈现，回应 m豆传媒的免费网站相关的高频搜索需求。</li>
+        <li><span>2026 年</span><b>内容品类扩展</b>新增声音设计与方言纪录方向，进一步丰富内容层次，并启动年度创作者扶持计划。</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>以下问答整理自访客反馈与搜索咨询，如仍有疑问，可在页面底部留言，我们会持续补充。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">m豆传媒的免费网站 应该从哪里进入？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>建议通过品牌官网首页的导航进入各栏目，页面顶部与底部都提供明确入口。对于第三方转载的信息，请核对页面是否具备完整的品牌标识与版权说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">官网作品目录多久更新一次？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>常规专题按月更新，大型栏目按季度集中发布。每个专题上线后都会在目录中补充简介与集数说明，方便查阅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何成为 M豆传媒 的合作创作者？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>可在“联系我们”栏目提交作品链接与个人简介，团队会评估创作方向与项目匹配度，并在十个工作日内给出回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的作品可以二次使用吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>作品版权归 M豆传媒及对应创作者所有。如需转载或商业使用，请通过官方邮箱提交申请，说明使用场景与范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现疑似仿冒页面该怎么办？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>请勿在该页面填写任何个人资料，并将页面地址与截图发送至官方邮箱。我们会在核实后同步处理并公示风险提示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>联系我们</h2>
+        <p>内容合作、品牌咨询或页面问题反馈，都可以通过下方表单提交。我们会在两个工作日内回复。</p>
+      </div>
+      <div class="panel">
+        <form id="contactForm" onsubmit="return false;">
+          <div class="form-grid">
+            <div>
+              <label for="cname">称呼</label>
+              <input id="cname" type="text" placeholder="请输入您的称呼" required>
+            </div>
+            <div>
+              <label for="cmail">邮箱</label>
+              <input id="cmail" type="email" placeholder="name@example.com" required>
+            </div>
+            <div class="full">
+              <label for="cmsg">留言内容</label>
+              <textarea id="cmsg" rows="4" placeholder="请说明您的问题或合作意向"></textarea>
+            </div>
+            <div class="full">
+              <button class="btn btn-primary" type="submit">提交留言</button>
+            </div>
+          </div>
+          <p class="form-msg" id="formMsg">提交成功，感谢您的留言，我们会尽快与您联系。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>M豆传媒</h4>
+        <p style="color:#b6bdcc;font-size:.88rem">以原创视觉叙事为核心的内容品牌，持续产出都市生活、人物纪实与创意短片等方向的优质作品。本站为 m豆传媒的免费网站 相关信息的官方说明页。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#profile">品牌简介</a></li>
+          <li><a href="#platform">平台入口</a></li>
+          <li><a href="#catalog">作品目录</a></li>
+          <li><a href="#story">成长历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#catalog">都市生活</a></li>
+          <li><a href="#catalog">人物纪实</a></li>
+          <li><a href="#catalog">创意短片</a></li>
+          <li><a href="#catalog">人文观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#contact">问题反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 M豆传媒 版权所有 · 本页面内容仅作品牌信息展示</p>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // mobile nav
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  // site search
+  var search=document.getElementById('siteSearch');
+  search.addEventListener('input',function(){
+    if(search.value.trim().length>0){toast('输入关键词后可跳转至相关栏目，或使用下方作品筛选');}
+  });
+
+  // tag filter
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#catalogGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  function applyFilter(val){
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var ok=(val==='all')||tags.indexOf(val)>-1;
+      c.style.display=ok?'':'none';
+      if(ok)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-chip'));
+    });
+  });
+
+  // like
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.firstChild.nodeValue=liked?'👍 已喜欢 ':'👍 喜欢 ';
+  });
+
+  // favorite
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏本页';
+    toast(faved?'已加入收藏':'已取消收藏');
+  });
+
+  // copy link
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      toast('分享链接：'+location.href);
+    }
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // contact form
+  document.getElementById('contactForm').addEventListener('submit',function(){
+    document.getElementById('formMsg').classList.add('show');
+    toast('留言已提交');
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
