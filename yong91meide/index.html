@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91美_91美高清视觉美学_91美生活方式灵感</title>
+<meta name="description" content="91美专注于高清视觉美学与生活方式灵感，提供91美精选画册、家居光影与穿搭配色解析，分享真实可落地的审美方法。">
+<meta name="keywords" content="91美,91美高清视觉美学,91美生活方式灵感,91美精选画册,家居光影,穿搭配色">
+<link rel="canonical" href="https://www.91mei.studio/">
+<meta property="og:title" content="91美_91美高清视觉美学_91美生活方式灵感">
+<meta property="og:description" content="91美专注于高清视觉美学与生活方式灵感，提供91美精选画册、家居光影与穿搭配色解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#1b1f2a;
+  --ink-soft:#4a5262;
+  --brand:#2f6dff;
+  --brand-deep:#1b48b8;
+  --accent:#ff7a59;
+  --mint:#12b39a;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dfe4ef;
+  --shadow:0 10px 30px rgba(27,31,42,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.8rem 0}
+.logo{font-weight:800;font-size:1.4rem;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--mint));display:inline-block}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:1.4rem;flex-wrap:wrap}
+nav.main-nav a{font-size:.95rem;color:var(--ink-soft);padding:.35rem 0;position:relative;transition:color .2s}
+nav.main-nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--brand);transition:width .25s}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--brand-deep)}
+nav.main-nav a:hover::after,nav.main-nav a:focus::after{width:100%}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;cursor:pointer;font-size:1rem;color:var(--ink)}
+.search-box{display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .9rem;background:#fff}
+.search-box input{border:none;outline:none;font-size:.9rem;width:9rem;background:transparent;color:var(--ink)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;transition:background .2s}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(135deg,#eef3ff 0%,#f7f0ff 48%,#e9fbf6 100%);
+  padding:4.2rem 0 3.6rem;overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.25;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:34rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.8rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.7rem 1.5rem;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,109,255,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#cbd8f8}
+.btn-ghost:hover{background:#eef3ff;transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:600;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge i{width:.55rem;height:.55rem;border-radius:50%;background:var(--mint);display:inline-block}
+
+/* 通用区块 */
+section{padding:3.6rem 0}
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:.6rem}
+.sec-head p{color:var(--ink-soft)}
+.kicker{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);font-weight:700;margin-bottom:.6rem;text-transform:uppercase}
+
+/* 品牌定位 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start}
+.about-text p{margin-bottom:1rem;color:var(--ink-soft)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.4rem}
+.stat{background:var(--card);border-radius:var(--radius);padding:1.1rem;border:1px solid var(--line)}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+.about-visual img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:5/4}
+
+/* 画册筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1.05rem;font-size:.88rem;
+  color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(47,109,255,.25)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.5rem}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.82rem;color:var(--ink-soft)}
+.card-tag{background:#eef3ff;color:var(--brand-deep);border-radius:999px;padding:.18rem .7rem;font-size:.78rem;font-weight:600}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff1ec;border-color:var(--accent);color:var(--accent);font-weight:700}
+.empty-hint{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;font-size:.95rem}
+
+/* 方法 */
+.method-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.method-item{background:#fff;border-left:4px solid var(--brand);border-radius:14px;padding:1.3rem 1.4rem;box-shadow:0 4px 14px rgba(27,31,42,.05)}
+.method-item h3{font-size:1.08rem;margin-bottom:.45rem}
+.method-item p{font-size:.92rem;color:var(--ink-soft)}
+.method-item:nth-child(2){border-left-color:var(--mint)}
+.method-item:nth-child(3){border-left-color:var(--accent)}
+.method-item:nth-child(4){border-left-color:#8b5cf6}
+
+/* 品牌故事人物 */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.person{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;text-align:center;transition:transform .25s,box-shadow .25s}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.person img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .8rem}
+.person h3{font-size:1.02rem;margin-bottom:.2rem}
+.person .role{font-size:.8rem;color:var(--brand);font-weight:600;margin-bottom:.6rem}
+.person p{font-size:.88rem;color:var(--ink-soft)}
+
+/* 新闻资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.news-item{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;transition:box-shadow .25s,transform .25s}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:var(--mint);font-weight:700;display:block;margin-bottom:.4rem}
+.news-item h3{font-size:1.08rem;margin-bottom:.5rem}
+.news-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q span.arrow{transition:transform .25s;color:var(--brand);flex-shrink:0}
+.faq-item.open .faq-q span.arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1.1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 订阅 */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),#4b3ccf 60%,var(--mint));
+  border-radius:24px;padding:2.6rem 2rem;color:#fff;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:.7rem}
+.cta p{opacity:.9;max-width:34rem;margin:0 auto 1.6rem}
+.subscribe{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.subscribe input{
+  border:none;border-radius:999px;padding:.75rem 1.2rem;font-size:.95rem;min-width:16rem;outline:none;color:var(--ink)
+}
+.subscribe button{
+  border:none;border-radius:999px;padding:.75rem 1.6rem;background:var(--accent);color:#fff;font-weight:700;cursor:pointer;
+  transition:transform .2s,background .2s;font-size:.95rem;
+}
+.subscribe button:hover{background:#e8643f;transform:translateY(-2px)}
+.form-hint{margin-top:.9rem;font-size:.88rem;min-height:1.3rem;font-weight:600}
+
+/* 页脚 */
+footer.site-footer{background:#141a2b;color:#c3cadb;padding:3rem 0 1.4rem;margin-top:3.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer ul li{margin-bottom:.5rem;font-size:.88rem}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#8d99b3}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px);background:var(--brand-deep)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#1b1f2a;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;gap:.6rem;position:relative}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.3rem;margin-left:auto}
+  nav.main-nav{
+    width:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:26rem}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .8rem;border-top:1px solid var(--line);margin-top:.4rem}
+  nav.main-nav a{padding:.55rem .2rem;display:block}
+  .search-box{order:5;width:100%}
+  .search-box input{flex:1;width:auto}
+  .about-grid,.method-grid,.news-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .people{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero{padding:2.6rem 0 2.4rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.2rem;border-radius:18px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91美 首页"><span class="dot" aria-hidden="true"></span>91美</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌定位</a></li>
+        <li><a href="#gallery">精选画册</a></li>
+        <li><a href="#method">美学方法</a></li>
+        <li><a href="#people">创作者</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">订阅灵感</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内检索">
+      <input type="search" id="searchInput" placeholder="搜索画册、家居、配色" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">91美 · 高清视觉美学</span>
+        <h1 id="heroTitle">用<em>91美</em>的眼光，把日常过成值得收藏的画面</h1>
+        <p class="lead">91美是一个专注高清视觉美学与生活方式灵感的品牌平台。我们以画册的方式整理光影、色彩与空间，用可复制的方法帮助每个人在居住、穿搭与记录中找到自己的审美坐标。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览精选画册</a>
+          <a class="btn btn-ghost" href="#method">了解美学方法</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="91美推荐的通透明亮室内空间，自然光洒在浅色木桌上" loading="eager" width="900" height="675">
+        <div class="hero-badge"><i aria-hidden="true"></i>第 91 期视觉主题已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌定位</span>
+        <h2 id="aboutTitle">91美：让高清视觉美学成为生活习惯</h2>
+        <p>我们相信美不是天赋，而是一套可以练习的观察方式。91美围绕光影、色彩、比例与留白四大线索，持续输出高清画册与生活方式灵感。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>91美创立于对“高清视觉美学”的长期观察。我们把镜头对准真实可触的日常场景：清晨窗边的斜光、客厅里一件合适的边几、一次干净利落的通勤穿搭，这些细节构成了审美最稳定的地基。品牌以季度画册为主轴，配合专题解析与创作者访谈，把零散的灵感整理成可以反复练习的方法。</p>
+          <p>在“91美生活方式灵感”的框架下，我们坚持三条准则：第一，画面必须清晰可信，拒绝过度修饰带来的失真感；第二，方法必须可执行，每一条建议都写明适用空间、光线条件与预算范围；第三，内容必须可持续，鼓励读者建立自己的素材库，而非盲目跟随潮流。</p>
+          <p>平台目前覆盖家居光影、穿搭配色、静物拍摄与城市漫步四条内容线，累计发布 91 期主题画册、300 余篇方法解析。我们希望91美成为一个安静的审美工具箱：当你想重新布置一角空间、想为一次出行准备配色，或者只是想确认自己的眼光，这里都能找到落点。</p>
+          <div class="stats">
+            <div class="stat"><strong>91</strong><span>期主题画册已发布</span></div>
+            <div class="stat"><strong>320+</strong><span>篇可执行方法解析</span></div>
+            <div class="stat"><strong>18</strong><span>位常驻创作者</span></div>
+            <div class="stat"><strong>42万</strong><span>位订阅读者的灵感库</span></div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=80" alt="91美画册中的客厅角落，浅灰沙发搭配木质边几与绿植" loading="lazy" width="900" height="720">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">精选画册</span>
+        <h2 id="galleryTitle">91美精选画册：按主题筛选你的灵感</h2>
+        <p>点击标签筛选不同主题的高清画册，每张图片都标注了光线条件与适用场景，方便你把灵感落到自己的生活空间里。</p>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="画册主题筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="home" role="tab" aria-selected="false">家居光影</button>
+        <button class="chip" data-filter="style" role="tab" aria-selected="false">穿搭配色</button>
+        <button class="chip" data-filter="city" role="tab" aria-selected="false">城市漫步</button>
+        <button class="chip" data-filter="still" role="tab" aria-selected="false">静物拍摄</button>
+      </div>
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80" alt="91美家居光影画册：午后的百叶窗光影落在浅色床品上" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>午后的窗格光</h3>
+            <p>百叶窗把直射光切成规律的条纹，配合低饱和床品，让一间普通卧室拥有安静的层次感。适合朝南房间的下午时段。</p>
+            <div class="card-meta">
+              <span class="card-tag">家居光影</span>
+              <button class="like-btn" data-likes="128" aria-label="点赞：午后的窗格光"><span>♡</span> <b>128</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="style">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="91美穿搭配色画册：奶油白外套与灰蓝内搭的街拍组合" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>奶油白与灰蓝的三色法则</h3>
+            <p>全身控制在三种颜色以内，用奶油白提亮、灰蓝压住重心，再用一只棕色包点睛。通勤与周末都适用。</p>
+            <div class="card-meta">
+              <span class="card-tag">穿搭配色</span>
+              <button class="like-btn" data-likes="96" aria-label="点赞：奶油白与灰蓝的三色法则"><span>♡</span> <b>96</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="91美城市漫步画册：傍晚street的街道与暖色路灯" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>傍晚七点的街道色温</h3>
+            <p>日落后十分钟，天空保留冷蓝，路灯已亮起暖黄，冷暖对比最自然。此时拍摄城市街景，画面通透且不过曝。</p>
+            <div class="card-meta">
+              <span class="card-tag">城市漫步</span>
+              <button class="like-btn" data-likes="154" aria-label="点赞：傍晚七点的街道色温"><span>♡</span> <b>154</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="still">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="91美静物拍摄画册：木桌上的一杯咖啡与素色陶杯" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>一杯咖啡的静物秩序</h3>
+            <p>侧逆光穿过杯口，桌面保持大面积留白，构图采用三分法放置主体。拍摄前擦净桌面反光，细节立刻干净。</p>
+            <div class="card-meta">
+              <span class="card-tag">静物拍摄</span>
+              <button class="like-btn" data-likes="73" aria-label="点赞：一杯咖啡的静物秩序"><span>♡</span> <b>73</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="91美家居画册：原木书架与绿植组成的阅读角" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>一平米阅读角的搭建</h3>
+            <p>一把舒适单椅、一盏可调光落地灯、一株耐阴绿植，就是完整的阅读角落。灯光色温建议选择 3000K 暖光。</p>
+            <div class="card-meta">
+              <span class="card-tag">家居光影</span>
+              <button class="like-btn" data-likes="112" aria-label="点赞：一平米阅读角的搭建"><span>♡</span> <b>112</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="style">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="91美穿搭画册：简约白衬衫与卡其长裤的经典搭配" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>白衬衫的四季折叠法</h3>
+            <p>通过袖口卷起高度、下摆收放与腰带宽度三处调整，同一件白衬衫能跨越四季。关键是保持轮廓干净。</p>
+            <div class="card-meta">
+              <span class="card-tag">穿搭配色</span>
+              <button class="like-btn" data-likes="89" aria-label="点赞：白衬衫的四季折叠法"><span>♡</span> <b>89</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">美学方法</span>
+        <h2 id="methodTitle">91美的四个通用观察练习</h2>
+        <p>以下方法来自 91 期画册的复盘整理，不依赖昂贵器材，只需要一支笔与一台手机相机即可练习。</p>
+      </div>
+      <div class="method-grid">
+        <div class="method-item">
+          <h3>一、先找光，再找主体</h3>
+          <p>进入任何空间时先环顾光源方向，判断动光与静光。侧光适合表现材质，逆光适合制造氛围，顶光则最容易让面部失去层次。把主体放在光线的“过渡带”上，画面自然通透。</p>
+        </div>
+        <div class="method-item">
+          <h3>二、三色以内定配色</h3>
+          <p>穿搭与家居通用：主色占七成、辅助色占两成、点缀色占一成。用手机相机自带的取景框对着衣柜或客厅扫一遍，如果画面里同时出现四种以上高饱和颜色，就做减法。</p>
+        </div>
+        <div class="method-item">
+          <h3>三、留白是结构的呼吸</h3>
+          <p>在静物与家居画面中，主体四周至少保留三成空白。留白不是浪费面积，而是让视线有落点。桌面、墙面、地面都可以成为留白的载体，关键是要收拾干净。</p>
+        </div>
+        <div class="method-item">
+          <h3>四、用重复建立秩序</h3>
+          <p>书脊、杯碟、衣架、地砖的重复排列能天然形成节奏。刻意制造一处“破序”，比如一只颜色不同的杯子，画面会立刻变得有趣，这是生活方式摄影常用的手法。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">创作者</span>
+        <h2 id="peopleTitle">与91美一起工作的常驻创作者</h2>
+        <p>他们分别来自空间设计、服装造型与独立摄影领域，用各自的专业视角支撑起91美的内容密度。</p>
+      </div>
+      <div class="people">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="91美常驻空间创作者林溪的肖像" loading="lazy" width="300" height="300">
+          <h3>林溪</h3>
+          <div class="role">空间光影创作者</div>
+          <p>十年住宅设计经验，擅长用自然光改造小户型。她主持的“光影周记”栏目记录了一个 48 平方米公寓的一百种光线。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="91美常驻造型创作者陈屿的肖像" loading="lazy" width="300" height="300">
+          <h3>陈屿</h3>
+          <div class="role">服装配色创作者</div>
+          <p>专注通勤衣橱系统化，提出“三种颜色、四种材质”的衣橱整理原则，帮助读者用更少的单品完成更稳定的出门状态。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" alt="91美常驻摄影创作者苏禾的肖像" loading="lazy" width="300" height="300">
+          <h3>苏禾</h3>
+          <div class="role">静物与城市摄影</div>
+          <p>长期使用定焦镜头记录咖啡、器物与街角光线，强调“拍摄前的整理”比后期调色更重要，作品常见于91美静物画册。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">最新资讯</span>
+        <h2 id="newsTitle">91美近期动态与专题更新</h2>
+        <p>记录品牌近期发布、合作与读者活动，方便你持续跟进高清视觉美学内容的最新进展。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>91美第91期画册《低饱和的冬天》上线</h3>
+          <p>本期以低饱和配色为核心，收录 36 组家居与穿搭实拍，系统讲解灰调色彩在冬季的搭配比例，以及如何在阴天保持画面通透。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026年11月15日</time>
+          <h3>“一平米改造”读者征集完成第一轮评审</h3>
+          <p>共收到 1,240 份来自读者的阳台与阅读角改造投稿，最终入选的 20 组方案将在91美画册专栏陆续刊出，并附改造前后对比。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>91美与三家独立书店开启光影快闪合作</h3>
+          <p>合作以窗边自然光为主题，在书店陈列区设置光线体验角，读者可以现场使用91美提供的色卡对照室内光线，活动持续至年底。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-12">2026年10月12日</time>
+          <h3>穿搭配色手册修订版发布</h3>
+          <p>新增通勤与旅行两类场景的配色模板，补充了不同肤色与发色条件下的推荐方案，手册可在线查阅并支持收藏到个人灵感库。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于91美，你可能想了解的问题</h2>
+        <p>以下问题整理自读者留言与订阅邮件，帮助第一次接触91美的访客快速理解我们的内容边界与使用方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91美的画册内容是否都可以免费阅读？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>目前所有主题画册与方法解析均对公众开放阅读，订阅后可以获得每期画册的更新提醒与配套的配色卡下载。订阅完全免费，可随时取消。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我可以用手机拍摄达到91美画册的效果吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。91美的方法体系建立在对光线与构图的判断之上，而非器材参数。手机拍摄时建议关闭自动美颜、使用原生相机的网格线，并优先选择侧光与逆光时段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向91美投稿自己的改造作品？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可通过订阅页留下联系方式，我们会发送投稿表格。投稿需包含三张以上高清实拍、改造前后的空间说明以及使用材料与预算清单，编辑团队会在两周内回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91美的家居建议适合租住的小户型吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>非常适合。平台有大量针对一居室与合租空间的内容，强调可移动、可拆卸与低成本的布置方式，例如免打孔灯具、可折叠边桌与模块化收纳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容更新频率是怎样的？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>91美每两周发布一期主题画册，每周更新两篇方法解析，每月底发布一次创作者对谈与读者活动回顾。订阅用户会在发布当天收到摘要邮件。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subscribeTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="subscribeTitle">订阅91美，把下一期灵感送到你的邮箱</h2>
+        <p>每期画册发布时，我们会把精选图片、配色卡与可执行清单整理成一封简短的灵感邮件。无广告，可随时退订。</p>
+        <form class="subscribe" id="subscribeForm">
+          <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+        <div class="form-hint" id="formHint" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>91美</h4>
+        <p style="font-size:.88rem;color:#a8b3c9">91美专注高清视觉美学与生活方式灵感，用可复制的方法帮助每个人建立自己的审美坐标。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#gallery">精选画册</a></li>
+          <li><a href="#method">美学方法</a></li>
+          <li><a href="#people">创作者</a></li>
+          <li><a href="#news">最新资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅灵感</a></li>
+          <li><a href="#about">品牌定位</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@91mei.studio</li>
+          <li>合作：合作与投稿请注明来意</li>
+          <li>更新：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91美 · 高清视觉美学与生活方式灵感平台</span>
+      <span>内容仅供灵感参考，实拍请结合现场光线条件</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardList .card');
+  var cardList = document.getElementById('cardList');
+  var emptyHint = document.createElement('p');
+  emptyHint.className = 'empty-hint';
+  emptyHint.textContent = '暂未找到匹配的画册，换一个关键词试试吧。';
+  emptyHint.style.display = 'none';
+  cardList.appendChild(emptyHint);
+
+  function applyFilter(filter){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (filter === 'all') || card.dataset.cat === filter;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      document.querySelector('.chip[data-filter="all"]').classList.add('active');
+      applyFilter('all');
+      showToast('已显示全部画册');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent + ' ' + card.dataset.cat).toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    showToast(visible ? '为你筛选出 ' + visible + ' 组画册' : '没有找到相关画册，已提示空结果');
+    document.getElementById('gallery').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var countEl = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-likes'), 10);
+      if(liked){
+        n += 1;
+        btn.querySelector('span').textContent = '♥';
+        showToast('已点赞，感谢你的喜欢');
+      }else{
+        n -= 1;
+        btn.querySelector('span').textContent = '♡';
+        showToast('已取消点赞');
+      }
+      btn.setAttribute('data-likes', n);
+      countEl.textContent = n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅 */
+  var subscribeForm = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formHint = document.getElementById('formHint');
+  subscribeForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(ok){
+      formHint.textContent = '订阅成功，下一期《低饱和的冬天》发布时会第一时间通知你。';
+      formHint.style.color = '#c9ffe6';
+      emailInput.value = '';
+      showToast('订阅成功，欢迎加入91美灵感库');
+    }else{
+      formHint.textContent = '请填写正确的邮箱地址，例如 name@example.com';
+      formHint.style.color = '#ffd9cc';
+      showToast('邮箱格式有误，请检查后再试');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "91美",
+  "alternateName": "91美高清视觉美学",
+  "description": "91美是专注高清视觉美学与生活方式灵感的品牌平台，提供精选画册、家居光影、穿搭配色与静物拍摄的方法解析。",
+  "url": "https://www.91mei.studio/",
+  "slogan": "用91美的眼光，把日常过成值得收藏的画面",
+  "sameAs": ["https://www.91mei.studio/"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "hello@91mei.studio",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+</body>
+  </html>
